@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League Standings | Elite Football Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/standings.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚽</text></svg>">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-futbol"></i> Lite<span>Football</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Matches</a></li>
+                    <li><a href="standings.html" class="active">Standings</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" onclick="themeManager.toggle()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3>Leagues</h3>
+                <ul class="league-list" id="leagueList">
+                    <li data-league="PL" class="active">
+                        <img src="https://crests.football-data.org/PL.png" alt="PL" class="league-logo">
+                        Premier League
+                    </li>
+                    <li data-league="PD">
+                        <img src="https://crests.football-data.org/PD.png" alt="PD" class="league-logo">
+                        La Liga
+                    </li>
+                    <li data-league="SA">
+                        <img src="https://crests.football-data.org/SA.png" alt="SA" class="league-logo">
+                        Serie A
+                    </li>
+                    <li data-league="BL1">
+                        <img src="https://crests.football-data.org/BL1.png" alt="BL1" class="league-logo">
+                        Bundesliga
+                    </li>
+                    <li data-league="FL1">
+                        <img src="https://crests.football-data.org/FL1.png" alt="FL1" class="league-logo">
+                        Ligue 1
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="section-title" style="display: flex; justify-content: space-between; align-items: center;">
+                <h2 id="leagueName">League Standings</h2>
+                <div class="standings-tabs" style="display: flex; gap: 0.5rem;">
+                    <button class="tab-btn active" data-tab="table" style="padding: 0.5rem 1rem; border: none; background: var(--primary-color); color: white; border-radius: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s;">Table</button>
+                    <button class="tab-btn" data-tab="scorers" style="padding: 0.5rem 1rem; border: none; background: var(--secondary-color); color: var(--text-main); border-radius: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s;">Top Scorers</button>
+                </div>
+            </section>
+
+            <div class="standings-table-container" id="standingsContainer">
+                <!-- Table will be loaded here -->
+            </div>
+
+            <div class="standings-table-container" id="scorersContainer" style="display: none;">
+                <!-- Scorers will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/standings.js"></script>
+</body>
+</html>

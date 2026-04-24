@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match Details | Elite Football Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/match.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚽</text></svg>">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <div class="logo" onclick="window.location.href='../index.html'" style="cursor: pointer;">
+                <i class="fas fa-futbol"></i> Lite<span>Football</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Matches</a></li>
+                    <li><a href="standings.html">Standings</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" onclick="themeManager.toggle()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container" style="display: block; max-width: 1000px;">
+        <div id="matchHeader" class="match-header-container">
+            <!-- Header content will be loaded here -->
+        </div>
+
+        <div class="match-tabs">
+            <button class="tab-btn active" data-tab="stats">Statistics</button>
+        </div>
+
+        <div id="tabContent" class="tab-content">
+            <!-- Tab content will be loaded here -->
+        </div>
+    </div>
+
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/match.js"></script>
+</body>
+</html>
